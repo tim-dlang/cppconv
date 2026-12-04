@@ -725,3 +725,13 @@
 //#include <QtSvgWidgets/qtsvgwidgetsexports.h>
 //#include <QtSvgWidgets/qtsvgwidgetsglobal.h>
 //#include <QtSvgWidgets/qtsvgwidgetsversion.h>
+
+// QtPrintSupport
+#include <QtPrintSupport/qabstractprintdialog.h>
+#include <QtPrintSupport/qpagesetupdialog.h>
+#include <QtPrintSupport/qprintdialog.h>
+#include <QtPrintSupport/qprintengine.h>
+#include <QtPrintSupport/qprinter.h>
+#include <QtPrintSupport/qprinterinfo.h>
+#include <QtPrintSupport/qprintpreviewdialog.h>
+#include <QtPrintSupport/qprintpreviewwidget.h>

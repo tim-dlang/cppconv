@@ -544,6 +544,7 @@ int main(string[] args)
                 "-Iqt6/orig/qtbase/QtQuickControls2",
                 "-Iqt6/orig/qtbase/QtSvg",
                 "-Iqt6/orig/qtbase/QtSvgWidgets",
+                "-Iqt6/orig/qtbase/QtPrintSupport",
                 "-Iqt6/orig/qtwebengine",
                 "-Iqt6/orig/qtwebengine/QtWebEngineCore",
                 "-Iqt6/orig/qtwebengine/QtWebEngineWidgets",
