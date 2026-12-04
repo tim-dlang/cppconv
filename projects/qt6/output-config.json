@@ -30,6 +30,7 @@
     "modulePatterns": [
         {"match": {"filename": "qt[0-9]*/(.*/)?(?P<M>[^/]*)\\.[^./]*"}, "moduleName": "unused.\\L%M"},
         {"match": {"filename": "qt[0-9]*/orig/qt.*/Qt(?P<P>.*)/q(?P<M>.*).h"}, "moduleName": "qt.\\L%P.%M"},
+        {"match": {"filename": "qt[0-9]*/orig/qt.*/QtPrintSupport/qtprintsupport(-config|exports|global|version)\\.h"}, "moduleName": "unused.printsupportservice"},
         {"match": {"filename": "qt[0-9]*/orig/qtwebengine/Qt(?P<P>.*)/qt?webengine(?P<M>.*).h"}, "moduleName": "qt.webengine.\\L%M", "extraPrefix": "\\L%P"},
         {"match": {"filename": "qt[0-9]*/orig/qtmultimedia/Qt(?P<P>.*)/q(?P<M>.*).h"}, "moduleName": "qt.multimedia.\\L%M", "extraPrefix": "\\L%P"},
         {"match": {"filename": "qt[0-9]*/orig/qtpdf/Qt(?P<P>.*)/qt?pdf(?P<M>.*).h"}, "moduleName": "qt.pdf.\\L%M", "extraPrefix": "\\L%P"},
@@ -54,6 +55,7 @@
         {"match": {"name": "QWidgetItemData"}, "moduleName": "qt.widgets.widgetitemdata"},
         {"match": {"name": "QTextDocumentPrivate"}, "moduleName": "qt.gui.textdocument"},
         {"match": {"name": "QWidgetList"}, "moduleName": "qt.widgets.widget"},
+        {"match": {"name": "QPrinter"}, "moduleName": "qt.printsupport.printer"},
         {"match": {"name": "QVector"}, "moduleName": "qt.core.vector"},
         {"match": {"name": "QStringList"}, "moduleName": "qt.core.stringlist"},
         {"match": {"name": ["MSG", "tagMSG"]}, "moduleName": "qt.core.coreapplication"},
@@ -70,6 +72,7 @@
         {"match": "QActionEvent", "kind": "class"},
         {"match": "QContextMenuEvent", "kind": "class"},
         {"match": "QTranslator", "kind": "class"},
+        {"match": "QPrinter", "kind": "class"},
 
         {"match": "QImage", "kind": "struct"},
         {"match": "QPixmap", "kind": "struct"},
@@ -478,6 +481,7 @@
         {"name": "QMetaObject::invokeMethod", "isTemplate": true},
         {"name": "QMetaObject::SuperData::link", "isTemplate": true},
         {"name": "QTimer::singleShot", "isTemplate": true},
+        {"filename": "qt[0-9]*/orig/qt.*/QtPrintSupport/qtprintsupport(-config|exports|global|version)\\.h"},
         {"filename": "gcc-rt/orig/include-cxx/.*"}
     ],
     "versionReplacements": {
